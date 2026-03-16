@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+generated_tickets/
+venv/
+.venv/
+env/
+*.pdf
+.streamlit/secrets.toml

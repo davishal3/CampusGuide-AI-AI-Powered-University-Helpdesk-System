@@ -1,0 +1,274 @@
+[
+  {
+    "issue_category": "fees",
+    "category_display": "Fees",
+    "problems": [
+      "Fee payment failed",
+      "Fee receipt issue",
+      "Refund issue",
+      "Pending dues",
+      "Late fee query",
+      "Installment request",
+      "Payment deducted but not updated",
+      "Fee concession query",
+      "Excess fee charged",
+      "Online payment portal issue"
+    ],
+    "department_name": "Accounts Office",
+    "office_location": "Admin Block, Ground Floor",
+    "contact_email": "accounts@university.edu",
+    "contact_phone": "9876543210",
+    "office_hours": "10:00 AM - 4:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Fee receipt",
+      "Payment screenshot"
+    ],
+    "alternate_department": "Student Section",
+    "priority_level": "high"
+  },
+  {
+    "issue_category": "scholarship",
+    "category_display": "Scholarship",
+    "problems": [
+      "Scholarship not received",
+      "Scholarship form issue",
+      "Verification pending",
+      "Bank details mismatch",
+      "Document upload problem",
+      "Scholarship renewal issue",
+      "Application rejected",
+      "Status not updated",
+      "Name mismatch in scholarship form",
+      "Scholarship amount pending"
+    ],
+    "department_name": "Scholarship Cell",
+    "office_location": "Block B, First Floor",
+    "contact_email": "scholarship@university.edu",
+    "contact_phone": "9876501234",
+    "office_hours": "10:00 AM - 3:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Scholarship form",
+      "Bank passbook",
+      "Income certificate"
+    ],
+    "alternate_department": "Accounts Office",
+    "priority_level": "medium"
+  },
+  {
+    "issue_category": "exam",
+    "category_display": "Examination",
+    "problems": [
+      "Exam form issue",
+      "Admit card not generated",
+      "Result not updated",
+      "Back paper query",
+      "Revaluation request",
+      "Practical exam issue",
+      "Attendance shortage issue",
+      "Wrong marks entered",
+      "Duplicate marksheet request",
+      "Exam center issue"
+    ],
+    "department_name": "Examination Cell",
+    "office_location": "Academic Block, Room 104",
+    "contact_email": "examcell@university.edu",
+    "contact_phone": "9123456780",
+    "office_hours": "9:30 AM - 4:30 PM",
+    "required_documents": [
+      "Student ID",
+      "Application form",
+      "Fee receipt"
+    ],
+    "alternate_department": "Registrar Office",
+    "priority_level": "high"
+  },
+  {
+    "issue_category": "hostel",
+    "category_display": "Hostel",
+    "problems": [
+      "Room allotment issue",
+      "Mess complaint",
+      "Hostel maintenance issue",
+      "Hostel fee issue",
+      "Room change request",
+      "Water problem in hostel",
+      "Electricity issue in hostel",
+      "Internet issue in hostel",
+      "Hostel gate pass issue",
+      "Complaint against roommate"
+    ],
+    "department_name": "Hostel Office",
+    "office_location": "Hostel Block Office",
+    "contact_email": "hostel@university.edu",
+    "contact_phone": "9988776655",
+    "office_hours": "9:00 AM - 5:00 PM",
+    "required_documents": [
+      "Hostel ID",
+      "Student ID",
+      "Allotment letter"
+    ],
+    "alternate_department": "Student Welfare Office",
+    "priority_level": "medium"
+  },
+  {
+    "issue_category": "wifi",
+    "category_display": "Wi-Fi / IT",
+    "problems": [
+      "Wi-Fi not working",
+      "Portal login issue",
+      "Email issue",
+      "LMS issue",
+      "Password reset problem",
+      "University website issue",
+      "Student portal not opening",
+      "ERP login problem",
+      "Lab computer issue",
+      "Software installation request"
+    ],
+    "department_name": "IT Helpdesk",
+    "office_location": "Computer Center",
+    "contact_email": "itsupport@university.edu",
+    "contact_phone": "9001122334",
+    "office_hours": "9:00 AM - 6:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Device details",
+      "Screenshot of issue"
+    ],
+    "alternate_department": "Admin Office",
+    "priority_level": "low"
+  },
+  {
+    "issue_category": "library",
+    "category_display": "Library",
+    "problems": [
+      "Library card issue",
+      "Book not issued",
+      "Fine issue",
+      "Lost library book",
+      "Library access problem",
+      "Digital library login issue",
+      "Book renewal problem",
+      "Noisy environment complaint",
+      "Book availability query",
+      "Reference section issue"
+    ],
+    "department_name": "Library Office",
+    "office_location": "Central Library, Ground Floor",
+    "contact_email": "library@university.edu",
+    "contact_phone": "9012345678",
+    "office_hours": "8:00 AM - 8:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Library card"
+    ],
+    "alternate_department": "Student Section",
+    "priority_level": "low"
+  },
+  {
+    "issue_category": "id_card",
+    "category_display": "ID Card",
+    "problems": [
+      "Lost ID card",
+      "Damaged ID card",
+      "New ID card request",
+      "ID card correction",
+      "Photo update in ID card",
+      "Temporary ID card request",
+      "ID card not issued yet",
+      "Wrong department on ID card"
+    ],
+    "department_name": "Student Section",
+    "office_location": "Admin Block, First Floor",
+    "contact_email": "studentsection@university.edu",
+    "contact_phone": "9090909090",
+    "office_hours": "10:00 AM - 4:00 PM",
+    "required_documents": [
+      "Student ID proof",
+      "Admission slip",
+      "Passport size photo"
+    ],
+    "alternate_department": "Registrar Office",
+    "priority_level": "medium"
+  },
+  {
+    "issue_category": "certificate",
+    "category_display": "Certificates",
+    "problems": [
+      "Bonafide certificate request",
+      "Migration certificate request",
+      "Character certificate request",
+      "Degree certificate issue",
+      "Provisional certificate request",
+      "Transcript request",
+      "Duplicate certificate request",
+      "Document verification request"
+    ],
+    "department_name": "Registrar Office",
+    "office_location": "Admin Block, Second Floor",
+    "contact_email": "registrar@university.edu",
+    "contact_phone": "9080808080",
+    "office_hours": "10:00 AM - 4:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Application form",
+      "Fee receipt"
+    ],
+    "alternate_department": "Student Section",
+    "priority_level": "medium"
+  },
+  {
+    "issue_category": "placement",
+    "category_display": "Placement",
+    "problems": [
+      "Placement registration issue",
+      "Resume verification",
+      "Interview schedule query",
+      "Company eligibility issue",
+      "Internship support",
+      "Offer letter query",
+      "Placement portal problem",
+      "Mock interview request"
+    ],
+    "department_name": "Placement Cell",
+    "office_location": "Training and Placement Office",
+    "contact_email": "placement@university.edu",
+    "contact_phone": "9070707070",
+    "office_hours": "9:30 AM - 5:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Resume",
+      "Academic records"
+    ],
+    "alternate_department": "Department Office",
+    "priority_level": "medium"
+  },
+  {
+    "issue_category": "grievance",
+    "category_display": "Grievance",
+    "problems": [
+      "Complaint against faculty",
+      "Complaint against student",
+      "Harassment complaint",
+      "Discipline issue",
+      "Ragging complaint",
+      "Campus safety issue",
+      "Mental health support request",
+      "General student grievance"
+    ],
+    "department_name": "Student Welfare Office",
+    "office_location": "Student Support Center",
+    "contact_email": "welfare@university.edu",
+    "contact_phone": "9060606060",
+    "office_hours": "10:00 AM - 5:00 PM",
+    "required_documents": [
+      "Student ID",
+      "Written complaint",
+      "Supporting proof if any"
+    ],
+    "alternate_department": "Registrar Office",
+    "priority_level": "high"
+  }
+]
